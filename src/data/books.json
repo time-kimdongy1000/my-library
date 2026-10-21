@@ -171,5 +171,63 @@
         "synopsis": "Fujino takes pride in drawing four-panel manga for her school newspaper until she sees the work of Kyomoto, a reclusive classmate whose extraordinary skill fills her with rivalry and self-doubt. When the two finally meet on graduation day, they discover that each has long admired the other's art and begin creating manga together. Their shared journey becomes a story about the joy and pain of creation—and the force that keeps an artist drawing."
       }
     }
+  },
+  {
+    "id": "ripping_someone_open_only_makes_them_bleed",
+    "title": "배를 가르면 피가 나올 뿐이야",
+    "author": "스미노 요루",
+    "cover": "/covers/ripping-someone-open-only-makes-them-bleed.jpg",
+    "reviewedAt": "2026-10-21",
+    "spineColor": "#282322",
+    "spineTopColor": "#d45b53",
+    "spineStyles": {
+      "ko": {
+        "titleSize": "11.5px",
+        "titleLetterSpacing": "0.2px",
+        "authorSize": "9.5px",
+        "authorLetterSpacing": "0.3px",
+        "gap": "7px",
+        "padding": "9px 4px"
+      },
+      "ja": {
+        "titleSize": "11px",
+        "titleLetterSpacing": "0.1px",
+        "authorSize": "9.5px",
+        "authorLetterSpacing": "0.3px",
+        "gap": "7px",
+        "padding": "9px 4px"
+      },
+      "en": {
+        "titleSize": "8.5px",
+        "titleLetterSpacing": "0",
+        "authorSize": "8.5px",
+        "authorLetterSpacing": "0",
+        "gap": "6px",
+        "padding": "8px 3px"
+      }
+    },
+    "social": {
+      "image": "/og/ripping-someone-open-only-makes-them-bleed.png",
+      "label": "나의 독서 기록",
+      "description": "아카네와 아이를 따라 내면의 감정과 우리가 선택한 행동 중 어디에 진짜 자신이 있는지 생각한 개인 독서 기록.",
+      "question": ["진짜 나는 내면에 있는가,", "내가 선택한 행동에 있는가?"]
+    },
+    "translations": {
+      "ko": {
+        "title": "배를 가르면 피가 나올 뿐이야",
+        "author": "스미노 요루",
+        "synopsis": "친구와 연인, 가족에게 둘러싸여 완벽한 일상을 보내는 듯한 여고생 이토바야시 아카네. 그러나 그 모습은 사랑받기 위해 만들어낸 연기이며, 진짜 마음을 내보일 수 있는 곳은 자신을 닮은 주인공이 등장하는 소설 《소녀의 행진》뿐이다. 어느 날 아카네는 소설 속 인물 ‘아이’와 꼭 닮은 사람을 만나고, 서로 다른 가면과 내면을 지닌 사람들의 삶이 교차하기 시작한다. 내면과 행동 중 무엇이 진짜 자신인지 묻는 청춘 군상극."
+      },
+      "ja": {
+        "title": "腹を割ったら血が出るだけさ",
+        "author": "住野よる",
+        "synopsis": "友人や恋人、家族に囲まれ、満ち足りた日々を送っているように見える女子高生・糸林茜寧。しかしその姿は、愛されるために作り上げた演技であり、本心を解放できるのは自分に似た主人公が登場する小説『少女のマーチ』を読んでいる間だけだった。ある日、茜寧は作中の〈あい〉にそっくりな人物と出会う。異なる仮面と内面を抱えた人々の人生が交差し、本当の自分は心の内と選んだ行動のどちらにあるのかを問いかける青春群像劇。"
+      },
+      "en": {
+        "title": "Ripping Someone Open Only Makes Them Bleed",
+        "author": "Yoru Sumino",
+        "synopsis": "High school student Akane Itobayashi seems to lead a full life surrounded by friends, a boyfriend, and family. Yet the person everyone loves is a performance she has created, and only the novel The Maiden's March lets her face the feelings she keeps hidden. Then she meets someone who looks exactly like Ai, a character from the book. As the lives of people carrying different masks and private selves intersect, this ensemble coming-of-age story asks whether the truest part of us lies within our feelings or in the actions we choose."
+      }
+    }
   }
 ]
