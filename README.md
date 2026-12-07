@@ -254,3 +254,9 @@ select private.set_comment_admin_password('본인만 아는 관리자 비밀번�
 ### 현재 운영 상태
 
 댓글 기능과 요청 제한 SQL은 2026년 9월 11일 Supabase 운영 프로젝트와 <https://pagesremain.com>에 적용되었습니다. 운영 환경에서 짧거나 지나치게 긴 본문, 같은 방문자의 연속 작성, 방문자 ID를 바꾼 동일 내용 등록, HTML/XSS 문자열, 잘못된 삭제 비밀번호 반복을 통제된 요청으로 검사했습니다. 모든 제한이 예상대로 작동했고 테스트 전후 공개 댓글 수가 같음을 확인했습니다. 서비스 장애를 유발할 수 있는 전체 한도 소진이나 대량 부하 시험은 수행하지 않습니다.
+
+## 잡지 발행
+
+잡지 서가는 /magazines/에서 열린다. 제작 프로젝트에서 독자가 승인한 PDF의 SHA-256을 기록한다. public/magazines/time-01/issue.json과 같은 형식으로 다음 호의 승인 정보 파일을 준비한다. 등록 도구는 node scripts/import-magazine.mjs 승인정보.json 승인본.pdf 로 실행한다. Poppler의 pdftoppm이 필요하다. 등록 도구는 해시를 대조하고 실제 첫 쪽에서 표지를 만든 뒤 PDF, 표지, 메타데이터를 한 호 폴더에 함께 저장한다. 같은 ID의 다른 판본은 덮어쓰지 않는다.
+
+npm run build와 npm run lint 후 승인한 호만 main에 반영한다. Cloudflare Pages 배포가 끝나면 /magazines/에서 호를 확인하고 /magazines/호ID/article.pdf의 해시를 승인본과 대조한다. 배포 장애의 재시도에는 기사 제작 API를 호출할 필요가 없다.

@@ -296,3 +296,4 @@
   .book-spine { transition: none; }
   .preview-cover, .book-preview.closing .preview-cover, .book-preview.leaving .preview-cover, .preview-copy { animation-duration: .01ms; animation-delay: 0ms; }
 }
+.magazine-nav { text-align:center; margin: -18px 0 24px; } .magazine-nav a { display:inline-block; padding:8px 18px; border:1px solid #b4a791; border-radius:4px; color:#374d40; }

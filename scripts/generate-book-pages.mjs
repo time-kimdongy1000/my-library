@@ -111,7 +111,7 @@ for (const language of languages) {
   }
 }
 
-const sitemapEntries = []
+const sitemapEntries = ['  <url><loc>https://pagesremain.com/magazines/</loc></url>']
 const addSitemapEntry = ({ url, pathSuffix, lastModified }) => {
   sitemapEntries.push(`  <url>\n    <loc>${url}</loc>\n${languages.map((language) => `    <xhtml:link rel="alternate" hreflang="${language}" href="${siteUrl}/${language}${pathSuffix}" />`).join('\n')}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl}/ko${pathSuffix}" />${lastModified ? `\n    <lastmod>${lastModified}</lastmod>` : ''}\n  </url>`)
 }
