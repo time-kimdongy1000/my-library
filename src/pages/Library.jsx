@@ -92,7 +92,6 @@ export default function Library({ language, onLanguageChange, visitorCount }) {
     <div className="library">
       <LanguageSelector language={language} onLanguageChange={onLanguageChange} />
       <h1 className="library-title" lang={language}>{copy.title}</h1>
-      <nav className="magazine-nav"><a href="/magazines/">{({ko:'잡지 서가', ja:'雑誌の本棚（韓国語）', en:'Magazine shelf (Korean)'})[language]} ↗</a></nav>
       <p className="shelf-instruction" lang={language}>{copy.hint}</p>
       {visitorCount !== null && (
         <p className="visitor-count" lang={language}>{visitorMessages[language](visitorCount)}</p>
